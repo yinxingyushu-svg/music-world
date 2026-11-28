@@ -1,0 +1,26 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 500" width="500" height="500">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#140926"/>
+      <stop offset="55%" stop-color="#9333ea"/>
+      <stop offset="100%" stop-color="#a855f7"/>
+    </linearGradient>
+    <linearGradient id="g2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.95"/>
+      <stop offset="45%" stop-color="#a855f7"/>
+      <stop offset="100%" stop-color="#9333ea"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="40%" r="55%">
+      <stop offset="0%" stop-color="#a855f7" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#140926" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="500" height="500" fill="url(#bg)"/>
+  <rect width="500" height="500" fill="url(#glow)"/>
+  <rect x="22" y="22" width="456" height="456" rx="28" fill="none" stroke="rgba(255,255,255,0.16)" stroke-width="1.5"/>
+    <path d="M 40 245 Q 145 140 250 245 T 460 245" fill="none" stroke="url(#g2)" stroke-width="8" stroke-linecap="round"/>
+    <path d="M 40 280 Q 145 175 250 280 T 460 280" fill="none" stroke="rgba(255,255,255,0.45)" stroke-width="4" stroke-linecap="round"/>
+    <path d="M 40 210 Q 145 105 250 210 T 460 210" fill="none" stroke="rgba(255,255,255,0.22)" stroke-width="3" stroke-linecap="round"/>
+  <text x="42" y="420" font-family="Inter, Segoe UI, sans-serif" font-size="30" font-weight="800" letter-spacing="3" fill="#ffffff">PURPLE</text>
+  <text x="42" y="454" font-family="Inter, Segoe UI, sans-serif" font-size="16" font-weight="600" letter-spacing="6" fill="rgba(255,255,255,0.72)">ECHO • MUSIC WORLD</text>
+</svg>

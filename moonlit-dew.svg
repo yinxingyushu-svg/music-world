@@ -1,0 +1,28 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 500" width="500" height="500">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1120"/>
+      <stop offset="55%" stop-color="#5b21b6"/>
+      <stop offset="100%" stop-color="#38bdf8"/>
+    </linearGradient>
+    <linearGradient id="g2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.95"/>
+      <stop offset="45%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#5b21b6"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="40%" r="55%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#0b1120" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="500" height="500" fill="url(#bg)"/>
+  <rect width="500" height="500" fill="url(#glow)"/>
+  <rect x="22" y="22" width="456" height="456" rx="28" fill="none" stroke="rgba(255,255,255,0.16)" stroke-width="1.5"/>
+    <circle cx="255" cy="215" r="95" fill="url(#g2)" opacity="0.9"/>
+    <circle cx="295" cy="190" r="78" fill="#0b1120"/>
+    <circle cx="140" cy="135" r="4" fill="#ffffff" opacity="0.8"/>
+    <circle cx="370" cy="120" r="3" fill="#ffffff" opacity="0.7"/>
+    <circle cx="170" cy="310" r="3.5" fill="#ffffff" opacity="0.6"/>
+  <text x="42" y="420" font-family="Inter, Segoe UI, sans-serif" font-size="30" font-weight="800" letter-spacing="3" fill="#ffffff">MOONLIT</text>
+  <text x="42" y="454" font-family="Inter, Segoe UI, sans-serif" font-size="16" font-weight="600" letter-spacing="6" fill="rgba(255,255,255,0.72)">DEW • MUSIC WORLD</text>
+</svg>

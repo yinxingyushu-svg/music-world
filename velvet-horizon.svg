@@ -1,0 +1,28 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 500" width="500" height="500">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1f1235"/>
+      <stop offset="55%" stop-color="#7c3aed"/>
+      <stop offset="100%" stop-color="#f43f5e"/>
+    </linearGradient>
+    <linearGradient id="g2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.95"/>
+      <stop offset="45%" stop-color="#f43f5e"/>
+      <stop offset="100%" stop-color="#7c3aed"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="40%" r="55%">
+      <stop offset="0%" stop-color="#f43f5e" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#1f1235" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="500" height="500" fill="url(#bg)"/>
+  <rect width="500" height="500" fill="url(#glow)"/>
+  <rect x="22" y="22" width="456" height="456" rx="28" fill="none" stroke="rgba(255,255,255,0.16)" stroke-width="1.5"/>
+    <circle cx="250" cy="215" r="95" fill="url(#g2)" opacity="0.88"/>
+    <rect x="0" y="255" width="500" height="245" fill="rgba(9,8,15,0.58)"/>
+    <line x1="60" y1="275" x2="440" y2="275" stroke="rgba(255,255,255,0.35)" stroke-width="2"/>
+    <line x1="100" y1="298" x2="400" y2="298" stroke="rgba(255,255,255,0.25)" stroke-width="2"/>
+    <line x1="145" y1="322" x2="355" y2="322" stroke="rgba(255,255,255,0.18)" stroke-width="2"/>
+  <text x="42" y="420" font-family="Inter, Segoe UI, sans-serif" font-size="30" font-weight="800" letter-spacing="3" fill="#ffffff">VELVET</text>
+  <text x="42" y="454" font-family="Inter, Segoe UI, sans-serif" font-size="16" font-weight="600" letter-spacing="6" fill="rgba(255,255,255,0.72)">HORIZON • MUSIC WORLD</text>
+</svg>

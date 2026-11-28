@@ -1,0 +1,27 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 500" width="500" height="500">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0d0b21"/>
+      <stop offset="55%" stop-color="#6366f1"/>
+      <stop offset="100%" stop-color="#e879f9"/>
+    </linearGradient>
+    <linearGradient id="g2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.95"/>
+      <stop offset="45%" stop-color="#e879f9"/>
+      <stop offset="100%" stop-color="#6366f1"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="40%" r="55%">
+      <stop offset="0%" stop-color="#e879f9" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#0d0b21" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="500" height="500" fill="url(#bg)"/>
+  <rect width="500" height="500" fill="url(#glow)"/>
+  <rect x="22" y="22" width="456" height="456" rx="28" fill="none" stroke="rgba(255,255,255,0.16)" stroke-width="1.5"/>
+    <polygon points="250,75 405,345 95,345" fill="none" stroke="rgba(255,255,255,0.45)" stroke-width="3"/>
+    <polygon points="250,120 360,320 140,320" fill="url(#g2)" opacity="0.45"/>
+    <line x1="60" y1="255" x2="210" y2="215" stroke="rgba(255,255,255,0.65)" stroke-width="3"/>
+    <line x1="290" y1="215" x2="440" y2="265" stroke="#e879f9" stroke-width="5"/>
+  <text x="42" y="420" font-family="Inter, Segoe UI, sans-serif" font-size="30" font-weight="800" letter-spacing="3" fill="#ffffff">PRISM</text>
+  <text x="42" y="454" font-family="Inter, Segoe UI, sans-serif" font-size="16" font-weight="600" letter-spacing="6" fill="rgba(255,255,255,0.72)">DRIFT • MUSIC WORLD</text>
+</svg>
